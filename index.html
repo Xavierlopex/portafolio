@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xavier López González · Desarrollador web, Android e IA</title>
+  <meta name="description" content="Portafolio de Xavier López González, desarrollador web, Android e IA en Almería. Paneles de datos, asistentes de IA, apps Android y webs.">
+  <meta property="og:title" content="Xavier López González · Portafolio">
+  <meta property="og:description" content="Desarrollador web, Android e IA en Almería.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="logo mono" href="#inicio">xavier<span>.lopez</span>()</a>
+      <nav aria-label="Secciones">
+        <ul class="nav">
+          <li><a href="#trabajo">Trabajo</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ========== INICIO ========== -->
+    <section id="inicio" class="wrap hero">
+      <div class="hero__text">
+        <p class="eyebrow mono">// Almería, España · presencial, híbrido o remoto</p>
+        <h1>Xavier López González</h1>
+        <p class="lead">Desarrollo paneles de datos y asistentes de IA que responden preguntas sobre tus datos. También hago apps Android y páginas web.</p>
+        <div class="actions">
+          <a class="btn btn--main" href="#trabajo">Ver mi trabajo</a>
+          <a class="btn" href="https://github.com/Xavierlopex">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/xavierlopezgonzalez">LinkedIn</a>
+        </div>
+      </div>
+      <div class="hero__photo">
+        <!-- Foto: guardar en assets/img/foto.jpg (cuadrada, fondo blanco). Si falta, se ven las iniciales. -->
+        <div class="avatar" aria-hidden="true">XL</div>
+        <img class="avatar__img" src="assets/img/foto.jpg" alt="Foto de Xavier López González" width="280" height="280" onerror="this.remove()">
+      </div>
+    </section>
+
+    <!-- ========== TRABAJO ========== -->
+    <!--
+      Orden de cada proyecto (inspirado en tentwright.com y sus portfolios enlazados):
+      imagen → tipo · año → nombre → descripción corta → tecnologías → enlaces.
+      Para añadir uno, copia un <article class="work"> entero y cambia sus datos.
+    -->
+    <section id="trabajo" class="band">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow mono">01 / trabajo</p>
+          <h2>Proyectos</h2>
+        </header>
+
+        <div class="works">
+
+          <article class="work">
+            <figure class="work__img">
+              <img src="assets/img/animexaltop-captura.jpg" alt="Captura de AnimeXalTop: portada con el podio de los tres mejores animes, el ranking completo y el chat de Kitsu abierto" loading="lazy" width="1400" height="845">
+            </figure>
+            <div class="work__body">
+              <p class="work__type mono">Web full-stack · IA · 2026</p>
+              <h3>AnimeXalTop</h3>
+              <p>Ranking de los mejores animes con datos de MyAnimeList, recomendaciones «Si te gusta X», tienda de merchandising con carrito y pago de prueba, y Kitsu, un asistente con Gemini. Proyecto final del curso IFCD99.</p>
+              <p class="work__tech mono">React · TypeScript · Vite · Express · Tailwind CSS · Gemini API · Jikan</p>
+              <p class="work__links">
+                <a href="https://animexaltop.ai.studio">Ver la web →</a>
+                <a href="https://github.com/Xavierlopex/animexaltop">Ver el código →</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="work">
+            <figure class="work__img">
+              <img src="assets/img/andarax-bi-captura.jpg" alt="Captura del panel de Conservas del Andarax: menú lateral y resumen general con KPIs de facturación, coste, margen y pedidos" loading="lazy" width="1400" height="875">
+            </figure>
+            <div class="work__body">
+              <p class="work__type mono">Business Intelligence · IA · 2026</p>
+              <h3>Conservas del Andarax · BI</h3>
+              <p>Plataforma para analizar ventas: KPIs, análisis comercial y de producto, control de calidad del dato, previsiones y SomosFruta AI, un asistente que responde preguntas sobre las ventas y dibuja gráficos en el chat.</p>
+              <p class="work__tech mono">React · TypeScript · Express · BigQuery · OpenRouter · Tailwind CSS</p>
+              <p class="work__links">
+                <a href="https://github.com/Xavierlopex/Prueba-practica-escolar">Ver el código →</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="work">
+            <figure class="work__img">
+              <img src="assets/img/xkipxongs-captura.jpg" alt="Captura de Xkipxongs: pantalla principal con el logo, el estado Inactivo y los botones Activar, Configurar gestos y Activar gestos de huella" loading="lazy" width="1400" height="875">
+            </figure>
+            <div class="work__body">
+              <p class="work__type mono">App Android · 2026</p>
+              <h3>Xkipxongs</h3>
+              <p>Controla la música sin tocar la pantalla: gestos en el lector de huellas, doble clic en los botones de volumen, botones de los auriculares o agitar el móvil. Funciona con cualquier reproductor.</p>
+              <p class="work__tech mono">Kotlin · Android SDK · Accessibility Service · Acelerómetro</p>
+              <p class="work__links">
+                <a href="https://github.com/Xavierlopex/Xkipxongs/releases/download/v1.0/Xkipxongs.apk">Descargar APK →</a>
+                <a href="https://github.com/Xavierlopex/Xkipxongs">Ver el código →</a>
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE MÍ ========== -->
+    <section id="sobre-mi" class="wrap section split">
+      <div class="split__main">
+        <p class="eyebrow mono">02 / sobre mí</p>
+        <h2>De enseñar informática a programar</h2>
+        <p>Soy licenciado en Educación en Informática, título homologado en España a nivel de Grado. Durante la carrera di clases de informática en primaria, secundaria y preuniversitario, y además hice apps móviles y páginas web.</p>
+        <p>Ahora me centro en datos e inteligencia artificial con el curso IFCD99 de Programación en IA y Big Data.</p>
+      </div>
+      <aside class="split__side">
+        <h3 class="mono side-title">habilidades</h3>
+        <ul class="tags">
+          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Node.js</li><li>Express</li>
+          <li>Kotlin</li><li>Android</li><li>Java</li><li>BigQuery</li><li>Gemini API</li><li>Git</li>
+        </ul>
+        <h3 class="mono side-title">idiomas</h3>
+        <p>Español nativo · Inglés C1</p>
+      </aside>
+    </section>
+
+    <!-- ========== TRAYECTORIA ========== -->
+    <section id="trayectoria" class="band">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow mono">03 / trayectoria</p>
+          <h2>Experiencia y formación</h2>
+        </header>
+        <div class="timeline-grid">
+          <div>
+            <h3 class="mono side-title side-title--warm">experiencia</h3>
+            <ol class="timeline">
+              <li><span class="mono">2021</span><strong>Desarrollador web · Servicios Médicos Cubanos</strong><p>Páginas web.</p></li>
+              <li><span class="mono">2020 – 2021</span><strong>Desarrollador de apps móviles · freelance</strong><p>Aplicaciones Android.</p></li>
+              <li><span class="mono">2019 – 2022</span><strong>Profesor de informática (prácticas docentes)</strong><p>Tres centros en Cuba: primaria, secundaria y preuniversitario.</p></li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="mono side-title side-title--warm">formación</h3>
+            <ol class="timeline">
+              <li><span class="mono">2026</span><strong>IFCD99 · Programación en IA y Big Data</strong><p>Almería. Java, seguridad y 5G, proyectos de BI y de IA.</p></li>
+              <li><span class="mono">2023</span><strong>Curso de programación · Academia DeSoft</strong></li>
+              <li><span class="mono">2018 – 2022</span><strong>Licenciatura en Educación en Informática</strong><p>Universidad Enrique José Varona. Homologada a Grado en España.</p></li>
+              <li><span class="mono">cursos</span><strong>Ciberseguridad · Publicación web · Unity con IA</strong></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ========== -->
+    <section id="contacto" class="wrap section contact">
+      <p class="eyebrow mono">04 / contacto</p>
+      <h2>¿Hablamos?</h2>
+      <p class="lead">Escríbeme por correo, llámame o búscame en LinkedIn.</p>
+      <ul class="contact__list">
+        <li><a class="btn btn--main" href="mailto:gonzalezlopez.xavi@gmail.com">gonzalezlopez.xavi@gmail.com</a></li>
+        <li><a class="btn" href="tel:+34643763740">+34 643 763 740</a></li>
+        <li><a class="btn" href="https://www.linkedin.com/in/xavierlopezgonzalez">LinkedIn</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="anio">2026</span> Xavier López González · Almería</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+  <script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+</body>
+</html>
